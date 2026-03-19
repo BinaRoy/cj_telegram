@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.TOML=void 0;const toml_parse_1=require("./toml-parse"),toml_stringify_1=require("./toml-stringify");class TOML{constructor(){this.codeDocMap=new Map}parse(e){return(0,toml_parse_1.parseToml)(e,this.codeDocMap)}stringify(e){return(0,toml_stringify_1.stringifyToml)(e,this.codeDocMap)}}exports.TOML=TOML;

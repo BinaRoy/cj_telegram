@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.CangjieAdaptorError=void 0;class CangjieAdaptorError extends Error{constructor(r){super(r),this.name=CangjieAdaptorError.NAME}}exports.CangjieAdaptorError=CangjieAdaptorError,CangjieAdaptorError.NAME="AdaptorError";

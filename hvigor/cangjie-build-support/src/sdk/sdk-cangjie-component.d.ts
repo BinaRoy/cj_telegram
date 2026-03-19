@@ -1,0 +1,86 @@
+import { SdkComponent } from './cangjie-sdk-info';
+/**
+ * cangjie sdk instance
+ *
+ * @since 2024-01-14
+ */
+export declare class SdkCangjieComponent {
+    private readonly _buildToolsPath;
+    private readonly _toolsBin;
+    private readonly _apiPath;
+    private readonly _sdkRoot;
+    private readonly _aarch64OhosLibPath;
+    private readonly _aarch64KitPath;
+    private readonly _x86OhosLibPath;
+    private readonly _x86KitPath;
+    private readonly _macroLibPath;
+    private readonly _runtimeLibPath;
+    private readonly _aarch64RuntimeOhosLib;
+    private readonly _x86RuntimeOhosLib;
+    private readonly _aarch64AsanRuntimeOhosLib;
+    private readonly _x86AsanRuntimeOhosLib;
+    private readonly _aarch64ApiCompatibility;
+    private readonly _aarch64WrapperMockLib;
+    private readonly _x86ApiCompatibility;
+    private readonly _x86WrapperMockLib;
+    private readonly _aarch64WrapperDiffLib;
+    private readonly _x86WrapperDiffLib;
+    private readonly _aarch64ApiMockLib;
+    private readonly _x86ApiMockLib;
+    private readonly _aarch64ApiCompatibleLib;
+    private readonly _x86ApiCompatibleLib;
+    private readonly _aarch64RuntimeCompatibilityLib;
+    private readonly _x86RuntimeCompatibilityLib;
+    private readonly _aarch64RuntimeMockLib;
+    private readonly _x86RuntimeMockLib;
+    private readonly _cjcPath;
+    private readonly _escapeAarch64WrapperMockLib;
+    private readonly _escapeX86WrapperMockLib;
+    private readonly _escapeAarch64WrapperDiffLib;
+    private readonly _escapeAarch64RuntimeMockLib;
+    private readonly _escapeX86WrapperDiffLib;
+    private readonly _escapeAarch64ApiMockLib;
+    private readonly _escapeX86ApiMockLib;
+    private readonly _escapeX86RuntimeMockLib;
+    private readonly _isEscapeSdk;
+    constructor(component: SdkComponent);
+    get buildToolsPath(): string;
+    get toolsBin(): string;
+    get apiPath(): string;
+    get sdkRoot(): string;
+    get runtimeLibPath(): string;
+    get aarch64RuntimeOhosLib(): string;
+    get x86RuntimeOhosLib(): string;
+    get aarch64AsanRuntimeOhosLib(): string;
+    get x86AsanRuntimeOhosLib(): string;
+    get cjcPath(): string;
+    get aarch64OhosLibPath(): string;
+    get aarch64KitPath(): string;
+    get x86OhosLibPath(): string;
+    get x86KitPath(): string;
+    get macroLibPath(): string;
+    get aarch64ApiCompatibility(): string;
+    get x86ApiCompatibility(): string;
+    get aarch64WrapperMockLib(): string;
+    get x86WrapperMockLib(): string;
+    get aarch64WrapperDiffLib(): string;
+    get x86WrapperDiffLib(): string;
+    get aarch64ApiMockLib(): string;
+    get x86ApiMockLib(): string;
+    get aarch64ApiCompatibleLib(): string;
+    get x86ApiCompatibleLib(): string;
+    get aarch64RuntimeCompatibilityLib(): string;
+    get x86RuntimeCompatibilityLib(): string;
+    get aarch64RuntimeMockLib(): string;
+    get x86RuntimeMockLib(): string;
+    get escapeAarch64WrapperMockLib(): string;
+    get escapeAarch64WrapperDiffLib(): string;
+    get escapeAarch64ApiMockLib(): string;
+    get escapeX86WrapperMockLib(): string;
+    get escapeX86WrapperDiffLib(): string;
+    get escapeX86ApiMockLib(): string;
+    get escapeAarch64RuntimeMockLib(): string;
+    get escapeX86RuntimeMockLib(): string;
+    get isEscapeSdk(): boolean;
+    private getRuntimeLib;
+}

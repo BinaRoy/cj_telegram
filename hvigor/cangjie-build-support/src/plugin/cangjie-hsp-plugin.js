@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.CangjieHspPlugin=void 0;const base_cangjie_plugin_1=require("./base-cangjie-plugin");class CangjieHspPlugin extends base_cangjie_plugin_1.BaseCangjiePlugin{constructor(e){super(e),this.hspPlugin=e}async initCangjieTasks(){await this.initTasks()}}exports.CangjieHspPlugin=CangjieHspPlugin;

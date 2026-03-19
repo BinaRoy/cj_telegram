@@ -1,0 +1,9 @@
+[package]
+  name = "ohos_app_cangjie_entry_test"
+  version = "1.0.0"
+  cjc-version = "1.1.0"
+  description = "Unit tests for CJ Telegram"
+  output-type = "executable"
+  src-dir = "."
+
+[dependencies]

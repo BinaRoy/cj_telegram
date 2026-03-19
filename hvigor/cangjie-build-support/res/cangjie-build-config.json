@@ -1,0 +1,101 @@
+{
+  "currentIdeVersion": "6.0",
+  "sdkVersionMapper": {
+    "12": "5.0",
+    "13": "5.0",
+    "14": "5.0",
+    "15": "5.0",
+    "16": "5.0",
+    "17": "5.0",
+    "18": "5.1",
+    "19": "5.1",
+    "20": "6.0",
+    "21": "6.0",
+    "22": "6.0"
+  },
+  "demandSrcPackages": [],
+  "demandBinPackages": ["stdx", "tpc", "cangjie-dynamicLoader-opensslFFI"],
+  "loaderSoLibs": [
+    "libark_interop_loader.so",
+    "libc++.so"
+  ],
+  "asanRuntimeLibs": [
+    "libcangjie-runtime.so"
+  ],
+  "stdDemandAllLibs": [
+    "libcangjie-std-ast.so",
+    "libcangjie-std-unittest.common.so",
+    "libcangjie-std-unittest.diff.so",
+    "libcangjie-std-unittest.mock.internal.so",
+    "libcangjie-std-unittest.mock.so",
+    "libcangjie-std-unittest.prop_test.so",
+    "libcangjie-std-unittest.so",
+    "libcangjie-std-reflect.so"
+  ],
+  "stdPkgDependLibsMapper": {
+    "std.ast": [
+      "libcangjie-std-ast.so"
+    ],
+    "std.unittest.common": [
+      "libcangjie-std-unittest.common.so"
+    ],
+    "std.unittest.diff": [
+      "libcangjie-std-unittest.diff.so",
+      "libcangjie-std-unittest.common.so"
+    ],
+    "std.unittest.mock.internal": [
+      "libcangjie-std-unittest.mock.internal.so"
+    ],
+    "std.unittest.mock": [
+      "libcangjie-std-unittest.mock.so",
+      "libcangjie-std-unittest.common.so",
+      "libcangjie-std-unittest.mock.internal.so"
+    ],
+    "std.unittest.prop_test": [
+      "libcangjie-std-unittest.prop_test.so",
+      "libcangjie-std-unittest.common.so"
+    ],
+    "std.unittest": [
+      "libcangjie-std-unittest.common.so",
+      "libcangjie-std-unittest.diff.so",
+      "libcangjie-std-unittest.mock.internal.so",
+      "libcangjie-std-unittest.mock.so",
+      "libcangjie-std-unittest.prop_test.so",
+      "libcangjie-std-unittest.so"
+    ],
+    "std.reflect": [
+      "libcangjie-std-reflect.so"
+    ]
+  },
+  "binPkgDependLibsMapper": {
+    "stdx.crypto.crypto": [
+      "cangjie-dynamicLoader-opensslFFI"
+    ],
+    "stdx.crypto.digest": [
+      "cangjie-dynamicLoader-opensslFFI"
+    ],
+    "stdx.crypto.keys": [
+      "stdx.crypto.keysFFI",
+      "cangjie-dynamicLoader-opensslFFI"
+    ],
+    "stdx.crypto.x509": [
+      "stdx.crypto.x509FFI",
+      "cangjie-dynamicLoader-opensslFFI"
+    ],
+    "stdx.net.http": [
+      "cangjie-dynamicLoader-opensslFFI"
+    ],
+    "stdx.net.tls": [
+      "stdx.net.tlsFFI",
+      "cangjie-dynamicLoader-opensslFFI"
+    ],
+    "ohos.net.connection": [
+      "ohos.ark_interop_helper"
+    ]
+  },
+  "tpcDependLibs": [
+    "libtpc.AbilityKit.interop_libs.uiability_interop.so",
+    "libtpc.CoreFileKit.backupextensionability_interop.so",
+    "libtpc.AbilityKit.interop_libs.ability_stage_interop.so"
+  ]
+}

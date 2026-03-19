@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/erc_root2/.ohos/config/default_cj_telegram_vM7yLszlCuh87ssjiOi9JjEZJS0up9mpZIgTenV6AiI=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BD8E095C9B734EA8D077D090CC29F83A865B38BE196CB5CEBCD41F55A696C5B0DFAF33251AEACA7",
+          "profile": "/Users/erc_root2/.ohos/config/default_cj_telegram_vM7yLszlCuh87ssjiOi9JjEZJS0up9mpZIgTenV6AiI=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/erc_root2/.ohos/config/default_cj_telegram_vM7yLszlCuh87ssjiOi9JjEZJS0up9mpZIgTenV6AiI=.p12",
+          "storePassword": "0000001BBF51DD91EF0BF8CAAA7387A40562FABABC5956D0A0AB5A8EAA24D1D78B69138BF6ADEF81DF79C9"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

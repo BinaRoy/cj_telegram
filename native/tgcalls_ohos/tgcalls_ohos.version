@@ -1,0 +1,56 @@
+{
+  global:
+    /* tgcalls lifecycle */
+    tgcalls_create;
+    tgcalls_destroy;
+
+    /* tgcalls control */
+    tgcalls_receive_signaling;
+    tgcalls_set_mute;
+    tgcalls_set_network_type;
+    tgcalls_set_low_battery;
+    tgcalls_set_input_volume;
+    tgcalls_set_output_volume;
+    tgcalls_set_speaker;
+    tgcalls_stop;
+
+    /* tgcalls video */
+    tgcalls_set_video_enabled;
+    tgcalls_set_video_aspect;
+    tgcalls_set_video_output;
+    tgcalls_switch_camera;
+    tgcalls_set_remote_media_state_cb;
+    tgcalls_set_local_video_output;
+
+    /* tgcalls debug */
+    tgcalls_get_debug_info;
+    tgcalls_get_last_error;
+    tgcalls_free_string;
+
+    /* tgcalls version */
+    tgcalls_get_versions;
+    tgcalls_get_max_layer;
+
+    /* tgcalls builder */
+    tgcalls_builder_new;
+    tgcalls_builder_set_key;
+    tgcalls_builder_set_outgoing;
+    tgcalls_builder_set_version;
+    tgcalls_builder_set_network_params;
+    tgcalls_builder_set_video;
+    tgcalls_builder_add_rtc_server;
+    tgcalls_builder_add_endpoint;
+    tgcalls_builder_create;
+    tgcalls_builder_free;
+
+    /* ohos audio device */
+    ohos_audio_create;
+    ohos_audio_start;
+    ohos_audio_stop;
+    ohos_audio_destroy;
+    ohos_audio_set_mute;
+    ohos_audio_set_volume;
+
+  local:
+    *;
+};
