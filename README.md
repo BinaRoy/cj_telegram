@@ -7,23 +7,25 @@
 ```
 cj_telegram/
 ├── entry/
+│   ├── libs/
+│   │   ├── arm64-v8a/                     # arm64 原生库（TDLib、OpenSSL、TgCalls 等）
+│   │   └── stdx/                          # 仓颉标准扩展库（stdx）
 │   ├── src/
-│   │   ├── main/
-│   │   │   ├── cangjie/
-│   │   │   │   ├── index.cj              # 应用入口
-│   │   │   │   ├── main_ability.cj        # Ability 入口
-│   │   │   │   ├── ability_stage.cj       # AbilityStage
-│   │   │   │   └── pages/
-│   │   │   │       ├── MainTabPage.cj     # 主 Tab 页面 ✨
-│   │   │   │       ├── ChatListPage.cj    # 聊天列表 (占位)
-│   │   │   │       ├── ContactListPage.cj # 联系人 (占位)
-│   │   │   │       └── SettingsPage.cj    # 设置 (占位)
-│   │   │   ├── module.json5
-│   │   │   └── resources/
-│   │   └── test/
-│   │       └── cangjie/
-│   │           ├── main_tab_test.cj       # 单元测试 ✅
-│   │           └── cjpm.toml
+│   │   └── main/
+│   │       ├── cangjie/
+│   │       │   ├── index.cj              # 应用入口
+│   │       │   ├── main_ability.cj        # Ability 入口
+│   │       │   ├── ability_stage.cj       # AbilityStage
+│   │       │   └── pages/
+│   │       │       ├── MainTabPage.cj     # 主 Tab 页面 ✨
+│   │       │       ├── ChatListPage.cj    # 聊天列表 (占位)
+│   │       │       ├── ContactListPage.cj # 联系人 (占位)
+│   │       │       └── SettingsPage.cj    # 设置 (占位)
+│   │       ├── cpp/
+│   │       │   ├── tgcalls_ohos/          # VoIP 库源码及构建脚本
+│   │       │   └── third_party/           # 第三方依赖构建脚本
+│   │       ├── module.json5
+│   │       └── resources/
 │   └── cjpm.toml
 └── README.md (本文件)
 ```
@@ -90,13 +92,6 @@ cjpm run
 ```bash
 cd cj_telegram/entry
 cjpm test
-```
-
-### 运行特定测试
-
-```bash
-# 只运行 MainTabPage 测试
-cjpm test src/test/cangjie/main_tab_test.cj
 ```
 
 ### 测试覆盖
