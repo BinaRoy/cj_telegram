@@ -18,3 +18,6 @@
 **/build-script-cache
 .vscode
 .DS_Store
+/phase4_test
+/entry/src/test
+/entry/src/ohosTest
