@@ -25,7 +25,7 @@ TG_OWT_SRC="$THIRD_PARTY/tg_owt"
 
 # Real build directory for HAP packaging
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-REAL_OUTPUT_DIR="$SCRIPT_DIR/../../entry/libs/arm64-v8a"
+REAL_OUTPUT_DIR="$SCRIPT_DIR/../../../../libs/arm64-v8a"
 
 MODE="${1:---stub}"
 

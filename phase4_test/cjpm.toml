@@ -1,7 +1,0 @@
-[package]
-name = "phase4_test"
-version = "1.0.0"
-cjc-version = "1.0.0"
-description = "Phase 4.1 Network Services Unit Test"
-output-type = "executable"
-src-dir = "."
